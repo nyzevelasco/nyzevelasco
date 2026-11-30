@@ -46,7 +46,7 @@ everything else is loading.
 |:--|:--|
 | **Lab Task 1: Using 2 dimensional arrays** | [Lab-Task1♣️](MIDTERMS/activity_1.pdf) |
 | **Lab Task 2: Using 3 dimensional arrays** | [Lab-Task2♣️](MIDTERMS/activity_2.pdf) |
- 
+| **Lab Task 3: Grades Code** | [Lab-Task2♣️](MIDTERMS/Activity3) | 
 <br>
 
 ### ✧ 𝐎𝐧 𝐭𝐡𝐞 𝐡𝐨𝐫𝐢𝐳𝐨𝐧. ✧
