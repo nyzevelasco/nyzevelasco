@@ -46,7 +46,9 @@ everything else is loading.
 |:--|:--|
 | **Lab Task 1: Using 2 dimensional arrays** | [Lab-Task1♣️](MIDTERMS/activity_1.pdf) |
 | **Lab Task 2: Using 3 dimensional arrays** | [Lab-Task2♣️](MIDTERMS/activity_2.pdf) |
-| **Lab Task 3: Grades Code** | [Lab-Task3♣️](MIDTERMS/Activity3) | 
+| **Lab Task 3: Grades Code** | [Lab-Task3♣️](MIDTERMS/Activity3) |
+| **Lab Task 3: Java Methods** | [Lab-Task3♣️](MIDTERMS/activity_3.pdf) |
+| **Lab Task 4: Recursive** | [Lab-Task3♣️](MIDTERMS/activity_4.pdf) | 
 <br>
 
 ### ✧ 𝐎𝐧 𝐭𝐡𝐞 𝐡𝐨𝐫𝐢𝐳𝐨𝐧. ✧
